@@ -474,20 +474,16 @@ h1, h2, h3 {
 /* Grade editorial — texto e imagem */
 .editorial {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   gap: clamp(2rem, 5vw, 4.5rem);
-  align-items: start;
+  align-items: center;
 }
 .editorial__body p + p { margin-top: 1.15rem; }
 .editorial__body p { color: var(--steel); line-height: 1.78; }
 .editorial__body strong { color: var(--graphite); font-weight: 600; }
 
 .figure { position: relative; }
-.figure--tall {
-  width: 100%;
-  max-width: 400px;
-  margin-inline: auto;
-}
+.figure--wide { width: 100%; }
 .figure__frame { overflow: hidden; background: var(--canvas); }
 .figure__frame img {
   width: 100%;
@@ -1491,12 +1487,12 @@ h1, h2, h3 {
           </p>
         </div>
 
-        <figure class="figure figure--tall">
+        <figure class="figure figure--wide">
           <div class="figure__frame">
-            <img src="assets/fotos/detalhe-01.webp" width="694" height="1152" loading="lazy" decoding="async"
-                 alt="Ilustração de parceria comercial entre representante e fabricante em um armazém de autopeças.">
+            <img src="assets/fotos/equipe-escritorio.webp" width="1400" height="776" loading="lazy" decoding="async"
+                 alt="Dois integrantes da equipe FA Martins trabalhando no escritório.">
           </div>
-          <figcaption>Relação de confiança · fabricante e representante</figcaption>
+          <figcaption>Equipe FA Martins · escritório comercial</figcaption>
         </figure>
       </div>
 
